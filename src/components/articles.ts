@@ -79,9 +79,13 @@ This tutorial is intended for a beginner who wants to get a MERN server up and r
 Made as a guide to help those wondering how to get started and start earning.
 
 ## The general idea
-Get your paperwork sorted. Depending on your country of residence there are various programs you can choose to work autonomously. In most cases, you will definitely require a legal card of residence.  Once the paperwork is sorted, invest in a Tax Attorney. Make sure to talk to private attorneys and also organizations of attorneys, in most cases writing by email is enough. (The more those you talk to, the cheaper your monthly rates will be)  Depending on your budget, invest in a vehicle. Living in Europe or a highly dense metropolitan area, has it’s benefits as we can easily buy a cheap bicycle or scooter.
-Next, apply for UberEats, or GrubHub.  Try to work for as many companies as possible. A good thing to remember: depending on the demand in your area, it might be better to work with a contract with UberEats.  Once approved, which usually happens if you live in the same city or country you are applying for, begin working.  And keep track of all biz expenses and make sure to submit them to your Tax Attorney on a quarterly and annual basis.
-This has been a simple guide for breaking into food delivery whilst making it a profitable endeavor.`,
+Get your paperwork in order. Depending on your country of residence, there are different legal structures available for working autonomously, and in most cases you will need valid residency documentation. Once your paperwork is complete, it is advisable to consult a tax professional. Reach out to both private tax attorneys and professional associations; initial contact by email is usually sufficient, and comparing options can help reduce ongoing costs.
+
+Next, consider your transportation. In Europe and other densely populated metropolitan areas, it is often possible to start with a relatively low investment, such as a bicycle or scooter, before upgrading to a more advanced vehicle if needed.
+
+After that, apply to food delivery platforms such as Uber Eats or Grubhub. Working with multiple platforms can increase flexibility and earnings, although in some regions it may be more advantageous to operate under a formal contract, depending on local demand. Once approved—typically a straightforward process if you apply within your city or country—begin working and carefully track all business-related expenses. These should be submitted to your tax professional on a quarterly and annual basis to remain compliant.
+
+This guide outlines a practical approach to getting started in food delivery while keeping the activity organized and financially sustainable.`,
     preview: `Made as a guide to help those wondering how to get started and start earning.`
   },
   {
